@@ -12,7 +12,7 @@ namespace cc::dto {
         QString difficulty;
         QStringList tags;
     };
-
+//.
 } // namespace cc::dto
 
 #endif
