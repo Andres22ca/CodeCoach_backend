@@ -1,0 +1,3 @@
+/home/andres/CLionProjects/codecoach-backend/build/CMakeFiles/problem_manager.dir
+/home/andres/CLionProjects/codecoach-backend/build/CMakeFiles/edit_cache.dir
+/home/andres/CLionProjects/codecoach-backend/build/CMakeFiles/rebuild_cache.dir
